@@ -4,7 +4,7 @@ A responsive NGO awareness webpage created as part of **Task 1** of the **InAmig
 
 ## 🔗 Live Demo
 
-**Website:** https://convivablecable22.github.io/inamigos_taskbyaj/awareness.html
+**Website:** https://inamigos-foundation-aj.netlify.app
 
 ## 📌 Project Overview
 
