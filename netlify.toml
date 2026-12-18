@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/awareness"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/awareness.html"
+  to = "/"
+  status = 301
